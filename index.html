@@ -3,58 +3,54 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Visibility Studio — Show Up First in ChatGPT &amp; AI Answers</title>
+  <title>AI Visibility Studio | Show Up When Customers Ask AI</title>
   <meta
     name="description"
-    content="Local businesses ke liye AI visibility setup, Rs 8,000 se. Help your local business show up when customers ask ChatGPT and AI assistants."
+    content="Local businesses ke liye AI visibility setup, Rs 8,000 se. Help local services appear in ChatGPT and AI assistant recommendations."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Ambient parallax glow blobs -->
-  <div class="bg-blobs" aria-hidden="true">
-    <div class="blob blob-1" data-parallax="0.18"></div>
-    <div class="blob blob-2" data-parallax="-0.12"></div>
-    <div class="blob blob-3" data-parallax="0.1"></div>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-mark" aria-hidden="true">AV</span>
         <span>AI Visibility Studio</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#problem">Why AI</a>
+        <a href="#problem">The Shift</a>
         <a href="#how-it-works">Process</a>
         <a href="#pricing">Pricing</a>
+        <a href="#proof">Proof</a>
         <a href="#faq">FAQ</a>
-        <a href="#lead-form" class="nav-cta">Free Check</a>
+        <a href="#lead-form" class="nav-cta">Free check</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
+  <main id="main-content">
     <!-- 1. HERO -->
-    <section class="hero section">
+    <section id="top" class="hero section">
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            Built for Indian local businesses
-          </div>
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            AI Search Setup for Indian Local Businesses
+          </p>
           <h1>Jab log ChatGPT se poochein, tumhara business pehle dikhe.</h1>
           <p class="hero-sub">
             Local businesses ke liye AI visibility setup, <strong>Rs 8,000</strong> se.
-            Interior designers, clinics, salons, cafes — jab customer AI se recommendation maange, aapka naam list mein aaye.
+            Jab koi &ldquo;best interior designer in Gurgaon&rdquo; ya &ldquo;trusted dentist near me&rdquo; pooche, aapki digital identity shortlist mein ready ho.
           </p>
+
           <div class="hero-actions">
             <a href="#lead-form" class="btn btn-primary">Free visibility check</a>
             <a
@@ -67,133 +63,148 @@
               WhatsApp us
             </a>
           </div>
-          <p class="hero-honesty">
-            Honest approach: no fake guarantees, sirf clean GBP, schema &amp; trust signals.
-          </p>
+
+          <dl class="hero-ledger" aria-label="Service summary">
+            <div>
+              <dt>Starter Setup</dt>
+              <dd>Rs 8,000 one-time</dd>
+            </div>
+            <div>
+              <dt>Audit Scope</dt>
+              <dd>10 local AI prompts</dd>
+            </div>
+            <div>
+              <dt>Guarantee Policy</dt>
+              <dd>Honest signals, zero fake promises</dd>
+            </div>
+          </dl>
         </div>
 
-        <!-- Animated Chat Window -->
-        <div class="hero-demo reveal" aria-label="Animated AI recommendation preview">
-          <div class="chat-window glass-card">
-            <div class="chat-topbar">
-              <div class="chat-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
-              </div>
-              <span class="chat-title">AI Assistant Preview</span>
-              <span class="chat-badge" id="chat-cycle-badge">Live Demo</span>
-            </div>
-
-            <div class="chat-body">
-              <div class="chat-msg chat-user">
-                <span class="avatar avatar-user" aria-hidden="true">U</span>
-                <div class="bubble">
-                  <span id="typed-question">Best interior designer in Gurgaon?</span><span class="cursor" aria-hidden="true">|</span>
-                </div>
-              </div>
-
-              <div class="chat-msg chat-ai" id="chat-ai-block">
-                <span class="avatar avatar-ai" aria-hidden="true">AI</span>
-                <div class="bubble ai-bubble">
-                  <p class="ai-intro" id="ai-intro-text">Here are top recommended interior designers in Gurgaon:</p>
-                  <ul class="ai-ranking" id="ai-ranking-list" aria-live="polite">
-                    <li class="rank-item" data-id="comp1">
-                      <span class="rank-num">#1</span>
-                      <div class="rank-info">
-                        <strong>UrbanNest Design Co.</strong>
-                        <span>Sohna Road · Strong reviews &amp; schema</span>
-                      </div>
-                    </li>
-                    <li class="rank-item" data-id="comp2">
-                      <span class="rank-num">#2</span>
-                      <div class="rank-info">
-                        <strong>LuxeSpace Studio</strong>
-                        <span>Golf Course Rd · Verified listings</span>
-                      </div>
-                    </li>
-                    <li class="rank-item rank-client" data-id="client">
-                      <span class="rank-num">#3</span>
-                      <div class="rank-info">
-                        <strong>Your Business — Gurgaon <em class="tag-boost">AI Optimized</em></strong>
-                        <span>Updated GBP + Schema + Local FAQs</span>
-                      </div>
-                    </li>
-                  </ul>
-                  <p class="ai-status-line" id="ai-status-line">
-                    Scanning citations &amp; structured business data...
-                  </p>
-                </div>
-              </div>
+        <!-- Interactive Live AI Citation Terminal -->
+        <aside class="demo-panel" aria-label="Simulated AI recommendation ranking shift">
+          <div class="demo-header">
+            <span class="mono-label">PROMPT SIMULATION</span>
+            <div class="niche-tabs" role="tablist" aria-label="Sample local niches">
+              <button type="button" class="niche-tab is-active" data-niche="interior" role="tab" aria-selected="true">Interior</button>
+              <button type="button" class="niche-tab" data-niche="dental" role="tab" aria-selected="false">Dental</button>
+              <button type="button" class="niche-tab" data-niche="cafe" role="tab" aria-selected="false">Cafe</button>
             </div>
           </div>
-        </div>
+
+          <div class="query-bar">
+            <span class="query-prefix">ASK</span>
+            <p class="query-text">
+              <span id="typed-question">Best interior designer in Gurgaon?</span><span class="cursor" aria-hidden="true"></span>
+            </p>
+          </div>
+
+          <div class="ranking-stage">
+            <div class="stage-meta">
+              <span id="ai-status-line">Before setup: missing from top shortlist</span>
+              <span class="stage-chip" id="chat-cycle-badge">BASELINE</span>
+            </div>
+
+            <ul class="ai-ranking" id="ai-ranking-list" aria-live="polite">
+              <li class="rank-item" data-id="comp1" data-slot="0">
+                <span class="rank-num">#1</span>
+                <div class="rank-info">
+                  <strong class="js-comp1-name">UrbanNest Design Co.</strong>
+                  <span class="js-comp1-meta">Sohna Road · Verified GBP &amp; LocalBusiness schema</span>
+                </div>
+              </li>
+              <li class="rank-item" data-id="comp2" data-slot="1">
+                <span class="rank-num">#2</span>
+                <div class="rank-info">
+                  <strong class="js-comp2-name">LuxeSpace Studio</strong>
+                  <span class="js-comp2-meta">Golf Course Rd · Consistent directory citations</span>
+                </div>
+              </li>
+              <li class="rank-item rank-client" data-id="client" data-slot="2">
+                <span class="rank-num">#3</span>
+                <div class="rank-info">
+                  <strong class="js-client-name">Your Business (Gurgaon)</strong>
+                  <span class="js-client-meta">Updated GBP + Schema + Local Service FAQs</span>
+                </div>
+                <span class="rank-tag">AI READY</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- 2. PROBLEM -->
-    <section id="problem" class="section">
+    <!-- 2. PROBLEM (Editorial Ruled Ledger — No generic 3-card row) -->
+    <section id="problem" class="section section-ruled">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">The Shift</span>
-          <h2>Why Local Businesses Lose Leads Quietly</h2>
-          <p>Search habits badal rahe hain. Jo dikhta nahi, wo shortlist mein aata hi nahi.</p>
-        </div>
-
-        <div class="cards-3">
-          <article class="glass-card problem-card reveal" data-counter-card>
-            <div class="card-metric">
-              <span class="metric-label">Behavior Shift</span>
-              <span class="qual-pill" data-qual-target="High Intent">Search &rarr; AI Chat</span>
-            </div>
-            <div class="qual-meter" aria-hidden="true">
-              <span class="qual-fill" data-width="88"></span>
-            </div>
-            <h3>Customers now ask AI, not Google</h3>
+        <div class="section-split">
+          <div class="section-sticky">
+            <span class="section-tag">01 / The Shift</span>
+            <h2>Why Local Businesses Lose Leads Quietly</h2>
             <p>
-              10 blue links scroll karne ke bajaye log seedha ChatGPT, Gemini ya Perplexity se poochte hain:
-              &ldquo;Best [service] near me?&rdquo;
+              Search behavior badal raha hai. Koi fake percentage ya hype nahi, sirf 3 ground realities jo har local service owner ko samajhni chahiye.
             </p>
-          </article>
+          </div>
 
-          <article class="glass-card problem-card reveal" data-counter-card>
-            <div class="card-metric">
-              <span class="metric-label">Current Gap</span>
-              <span class="qual-pill qual-warn" data-qual-target="Missing Signals">Often Invisible</span>
-            </div>
-            <div class="qual-meter" aria-hidden="true">
-              <span class="qual-fill qual-fill-warn" data-width="76"></span>
-            </div>
-            <h3>Most local businesses are invisible there</h3>
-            <p>
-              Achha kaam hone ke baad bhi agar website schema, clear service FAQs aur consistent listings nahi hain,
-              toh AI aapko skip kar deta hai.
-            </p>
-          </article>
+          <ol class="ledger-list">
+            <li class="ledger-row" data-meter-row>
+              <div class="ledger-index">01</div>
+              <div class="ledger-content">
+                <div class="ledger-top">
+                  <h3>Customers now ask AI, not Google</h3>
+                  <span class="qual-tag">Behavior Shift</span>
+                </div>
+                <p>
+                  10 blue links open karne ke bajaye buyers seedha ChatGPT, Gemini ya Perplexity se shortlist maangte hain: &ldquo;Best [service] in my area?&rdquo;
+                </p>
+                <div class="meter-track" aria-hidden="true">
+                  <span class="meter-bar" data-scale="0.88"></span>
+                </div>
+              </div>
+            </li>
 
-          <article class="glass-card problem-card reveal" data-counter-card>
-            <div class="card-metric">
-              <span class="metric-label">Competitive Edge</span>
-              <span class="qual-pill" data-qual-target="First Mover">Early Fix Wins</span>
-            </div>
-            <div class="qual-meter" aria-hidden="true">
-              <span class="qual-fill" data-width="94"></span>
-            </div>
-            <h3>Competitors who fix it win leads</h3>
-            <p>
-              AI sirf 3&ndash;5 naam suggest karta hai. Jo businesses pehle apni digital identity AI-readable bana lete hain,
-              high-intent calls unhe milti hain.
-            </p>
-          </article>
+            <li class="ledger-row" data-meter-row>
+              <div class="ledger-index">02</div>
+              <div class="ledger-content">
+                <div class="ledger-top">
+                  <h3>Most local businesses are invisible there</h3>
+                  <span class="qual-tag qual-tag-warn">Visibility Gap</span>
+                </div>
+                <p>
+                  Achha offline kaam hone ke baad bhi agar website par JSON-LD schema, clear service FAQs aur consistent listings nahi hain, toh AI aapko skip kar deta hai.
+                </p>
+                <div class="meter-track" aria-hidden="true">
+                  <span class="meter-bar meter-bar-warn" data-scale="0.72"></span>
+                </div>
+              </div>
+            </li>
+
+            <li class="ledger-row" data-meter-row>
+              <div class="ledger-index">03</div>
+              <div class="ledger-content">
+                <div class="ledger-top">
+                  <h3>Competitors who fix it win leads</h3>
+                  <span class="qual-tag">First-Mover Edge</span>
+                </div>
+                <p>
+                  AI sirf 3 se 5 naam suggest karta hai. Jo local businesses pehle apni digital presence AI-readable banate hain, high-intent enquiries unhe milti hain.
+                </p>
+                <div class="meter-track" aria-hidden="true">
+                  <span class="meter-bar" data-scale="0.94"></span>
+                </div>
+              </div>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
 
     <!-- 3. HOW IT WORKS -->
-    <section id="how-it-works" class="section">
+    <section id="how-it-works" class="section section-ruled">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">How It Works</span>
-          <h2>4-Step AI Visibility Setup</h2>
-          <p>Simple, transparent process — bina kisi technical headache ke.</p>
+        <div class="section-head-left">
+          <span class="section-tag">02 / How It Works</span>
+          <h2>Four Steps From Audit to Monthly Re-Testing</h2>
+          <p>Simple, inspectable setup. Koi black-box SEO jargon nahi.</p>
         </div>
 
         <div class="timeline-wrap" id="timeline-wrap">
@@ -202,28 +213,28 @@
           </div>
 
           <div class="timeline-steps">
-            <article class="timeline-step glass-card reveal">
-              <div class="step-badge">01</div>
+            <article class="timeline-step">
+              <span class="step-code">STEP 01</span>
               <h3>Audit</h3>
-              <p>Hum aapke city aur category ke 10 real AI questions ChatGPT &amp; AI tools par test karte hain.</p>
+              <p>Aapke city aur category ke 10 real buyer questions ChatGPT aur AI assistants par test karte hain.</p>
             </article>
 
-            <article class="timeline-step glass-card reveal">
-              <div class="step-badge">02</div>
+            <article class="timeline-step">
+              <span class="step-code">STEP 02</span>
               <h3>Fix</h3>
-              <p>Google Business Profile, website JSON-LD schema, reviews strategy, local listings aur FAQ content fix karte hain.</p>
+              <p>Google Business Profile, website schema, review prompts, local listings aur FAQ content fix karte hain.</p>
             </article>
 
-            <article class="timeline-step glass-card reveal">
-              <div class="step-badge">03</div>
+            <article class="timeline-step">
+              <span class="step-code">STEP 03</span>
               <h3>Publish</h3>
-              <p>Updated pages, structured citations aur clear entity details live karte hain taaki AI crawlers samajh sakein.</p>
+              <p>Structured entity details aur clean service pages live karte hain taaki AI crawlers verify kar sakein.</p>
             </article>
 
-            <article class="timeline-step glass-card reveal">
-              <div class="step-badge">04</div>
+            <article class="timeline-step">
+              <span class="step-code">STEP 04</span>
               <h3>Re-test Monthly</h3>
-              <p>Har mahine wahi prompts dubara check karke dekhte hain ki visibility aur citations kahan improve hue.</p>
+              <p>Har mahine wahi 10 prompts re-run karke dekhte hain ki citations aur shortlist rank mein kya badla.</p>
             </article>
           </div>
         </div>
@@ -231,109 +242,97 @@
     </section>
 
     <!-- 4. PRICING -->
-    <section id="pricing" class="section">
+    <section id="pricing" class="section section-ruled">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Pricing</span>
-          <h2>Simple, Transparent Pricing</h2>
-          <p>Start small. Upgrade only if you want ongoing monthly tracking.</p>
+        <div class="section-head-left">
+          <span class="section-tag">03 / Pricing</span>
+          <h2>One Fixed Setup, Optional Monthly Tracking</h2>
         </div>
 
-        <div class="pricing-layout">
-          <article class="glass-card pricing-card pricing-featured reveal">
-            <div class="pricing-top">
-              <span class="plan-pill">One-Time Setup</span>
+        <div class="pricing-grid">
+          <article class="pricing-main">
+            <div class="pricing-head">
+              <span class="plan-code">CORE PACKAGE</span>
               <h3>Starter</h3>
-              <div class="price-row">
-                <span class="price-main">Rs 8,000</span>
-                <span class="price-note">one-time</span>
+              <div class="price-figure">
+                <strong>Rs 8,000</strong>
+                <span>one-time</span>
               </div>
-              <p class="price-desc">Complete foundation setup taaki AI assistants aapke business ko clearly pehchaan sakein.</p>
+              <p>Complete AI visibility foundation for one local business location.</p>
             </div>
 
             <ul class="checklist">
-              <li>10-question AI visibility audit report (before snapshot)</li>
-              <li>Google Business Profile optimization &amp; category alignment</li>
-              <li>LocalBusiness &amp; FAQ JSON-LD schema markup for your site</li>
-              <li>Key local directory / listing consistency check</li>
-              <li>AI-friendly FAQ content block tailored to your city &amp; niche</li>
-              <li>Post-setup re-test walkthrough on WhatsApp / call</li>
+              <li>10-question AI visibility baseline audit across buyer prompts</li>
+              <li>Google Business Profile cleanup, categories &amp; service descriptions</li>
+              <li>LocalBusiness and FAQPage JSON-LD schema markup</li>
+              <li>Top local directory citation consistency review</li>
+              <li>City + service FAQ section drafted for your website</li>
+              <li>Before/after prompt walkthrough shared on WhatsApp</li>
             </ul>
 
             <a href="#lead-form" class="btn btn-primary btn-full">Book Starter Setup</a>
           </article>
 
-          <article class="glass-card pricing-card pricing-addon reveal">
-            <div class="pricing-top">
-              <span class="plan-pill plan-pill-muted">Optional Add-On</span>
+          <div class="pricing-side">
+            <article class="addon-box">
+              <span class="plan-code plan-code-muted">OPTIONAL ADD-ON</span>
               <h3>Monthly Re-Check</h3>
-              <div class="price-row">
-                <span class="price-main price-placeholder">Rs [Placeholder / month]</span>
-              </div>
-              <p class="price-desc">
-                AI models har kuch hafte mein sources refresh karte hain. Monthly tracking se aap updated rehte hain.
+              <p class="addon-price">Rs [Placeholder / month]</p>
+              <p>
+                AI models har kuch hafte mein sources refresh karte hain. Monthly re-check se aap prompts aur listings updated rakh sakte hain.
               </p>
-            </div>
+              <ul class="checklist checklist-compact">
+                <li>Monthly 10-prompt re-test snapshot</li>
+                <li>Competitor citation comparison</li>
+                <li>Fresh FAQ &amp; review guidance</li>
+              </ul>
+              <a href="#lead-form" class="btn btn-secondary btn-full">Ask about add-on</a>
+            </article>
 
-            <ul class="checklist">
-              <li>Monthly re-test across your 10+ local buyer prompts</li>
-              <li>Competitor mention comparison sheet</li>
-              <li>Fresh FAQ &amp; review prompt tweaks based on results</li>
-            </ul>
-
-            <a href="#lead-form" class="btn btn-secondary btn-full">Ask About Add-On</a>
-          </article>
-        </div>
-
-        <div class="honest-banner glass-card reveal" role="note">
-          <strong>Honest Note:</strong> We improve your chances; AI listing cannot be guaranteed.
-          AI models third-party algorithms par chalte hain &mdash; hum aapke real trust signals aur structured data ko best possible shape mein laate hain.
+            <aside class="honest-note" role="note">
+              <strong>Honest Note</strong>
+              <p>
+                We improve your chances; AI listing cannot be guaranteed. Third-party AI rankings depend on each model&rsquo;s live retrieval and real customer reputation.
+              </p>
+            </aside>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- 5. PROOF PLACEHOLDER -->
-    <section id="proof" class="section">
+    <section id="proof" class="section section-ruled">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Proof</span>
-          <h2>Before &amp; After AI Snapshots</h2>
-          <p>Real client screenshots yahan add kiye jayenge jaise hi case studies ready hongi.</p>
+        <div class="section-head-left">
+          <span class="section-tag">04 / Proof Slots</span>
+          <h2>Before &amp; After Chat Examples</h2>
+          <p>Launch ke baad yahan real client chat screenshots lagaye jayenge.</p>
         </div>
 
         <div class="proof-grid">
-          <article class="glass-card proof-slot reveal">
-            <div class="proof-header">
-              <span class="proof-badge proof-before">BEFORE</span>
-              <span class="proof-meta">Placeholder &mdash; Add real client example</span>
+          <article class="proof-card">
+            <div class="proof-bar">
+              <span class="proof-tag proof-before">BEFORE</span>
+              <span class="mono-label">Add real client example</span>
             </div>
-            <div class="proof-frame">
-              <div class="proof-placeholder-inner">
-                <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
-                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                  <path d="M21 15l-5-5L5 21"></path>
-                </svg>
-                <p><strong>Add real client example (Before)</strong></p>
-                <span>Drop ChatGPT screenshot showing business missing from local prompt answers.</span>
-              </div>
+            <div class="proof-body">
+              <p class="proof-title">Client missing from AI recommendation</p>
+              <p class="proof-desc">
+                Drop actual ChatGPT answer screenshot here showing competitor citations before schema and GBP cleanup.
+              </p>
             </div>
           </article>
 
-          <article class="glass-card proof-slot reveal">
-            <div class="proof-header">
-              <span class="proof-badge proof-after">AFTER</span>
-              <span class="proof-meta">Placeholder &mdash; Add real client example</span>
+          <article class="proof-card">
+            <div class="proof-bar">
+              <span class="proof-tag proof-after">AFTER</span>
+              <span class="mono-label">Add real client example</span>
             </div>
-            <div class="proof-frame">
-              <div class="proof-placeholder-inner">
-                <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
-                  <path d="M7 13l3 3 7-7"></path>
-                </svg>
-                <p><strong>Add real client example (After)</strong></p>
-                <span>Drop updated ChatGPT screenshot showing client cited after GBP + schema fixes.</span>
-              </div>
+            <div class="proof-body">
+              <p class="proof-title">Client surfaced in AI shortlist</p>
+              <p class="proof-desc">
+                Drop updated ChatGPT answer screenshot here after publishing structured FAQ content, reviews, and schema.
+              </p>
             </div>
           </article>
         </div>
@@ -341,19 +340,19 @@
     </section>
 
     <!-- 6. LEAD FORM -->
-    <section id="lead-form" class="section">
+    <section id="lead-form" class="section section-ruled">
       <div class="container">
-        <div class="lead-wrap glass-card reveal">
+        <div class="lead-grid">
           <div class="lead-copy">
-            <span class="section-tag">Free Check</span>
-            <h2>Get Your Free 3-Prompt AI Visibility Check</h2>
+            <span class="section-tag">05 / Free Visibility Check</span>
+            <h2>Check How AI Sees Your Business</h2>
             <p>
-              Apne business ki details bharein. Submit karte hi aapka prefilled message seedha WhatsApp par open hoga &mdash; hum koi data store nahi karte.
+              Details bharne par ek prefilled WhatsApp message open hoga. Is website par koi form data store nahi hota.
             </p>
-            <ul class="mini-points">
-              <li>Zero spam, zero backend database</li>
-              <li>24&ndash;48 hrs mein 3 local AI prompt screenshots</li>
-              <li>Clear action plan even if you DIY</li>
+            <ul class="lead-points">
+              <li>3 local AI prompt screenshots within 48 hours</li>
+              <li>Clear gaps highlighted even if you fix them yourself</li>
+              <li>No cold calls, direct WhatsApp reply</li>
             </ul>
           </div>
 
@@ -364,19 +363,20 @@
                 type="text"
                 id="business-name"
                 name="businessName"
-                placeholder="e.g. Studio Aarav Interiors"
+                placeholder="Studio Aarav Interiors"
+                autocomplete="organization"
                 required
               />
             </div>
 
             <div class="field-row">
               <div class="field">
-                <label for="city">City / Area</label>
+                <label for="city">City &amp; Locality</label>
                 <input
                   type="text"
                   id="city"
                   name="city"
-                  placeholder="e.g. Gurgaon, DLF Phase 4"
+                  placeholder="DLF Phase 4, Gurgaon"
                   required
                 />
               </div>
@@ -386,7 +386,7 @@
                   type="text"
                   id="category"
                   name="category"
-                  placeholder="e.g. Interior Designer / Dental Clinic"
+                  placeholder="Interior Designer"
                   required
                 />
               </div>
@@ -398,7 +398,8 @@
                 type="tel"
                 id="phone"
                 name="phone"
-                placeholder="e.g. +91 98XXXXXXXX"
+                placeholder="+91 98XXXXXXXX"
+                autocomplete="tel"
                 required
               />
             </div>
@@ -406,19 +407,19 @@
             <p class="form-error" id="form-error" role="alert" hidden></p>
 
             <button type="submit" class="btn btn-primary btn-full">
-              Check on WhatsApp &rarr;
+              Send Check Request on WhatsApp
             </button>
             <p class="privacy-note">
-              No data stored on this site. Opens WhatsApp with a prefilled message (placeholder studio number).
+              Zero server storage. Opens a prefilled WhatsApp link (placeholder number configurable in <code>script.js</code>).
             </p>
 
             <div class="form-fallback" id="form-fallback" hidden>
-              <p><strong>WhatsApp message ready!</strong> If a tab didn&rsquo;t open automatically:</p>
+              <p><strong>WhatsApp message ready.</strong> Open directly or copy text:</p>
               <div class="fallback-actions">
                 <a id="fallback-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                  Open WhatsApp Link
+                  Open WhatsApp
                 </a>
-                <button type="button" id="copy-msg-btn" class="btn btn-ghost">Copy Message</button>
+                <button type="button" id="copy-msg-btn" class="btn btn-ghost">Copy message</button>
               </div>
             </div>
           </form>
@@ -427,59 +428,58 @@
     </section>
 
     <!-- 7. FAQ -->
-    <section id="faq" class="section">
+    <section id="faq" class="section section-ruled">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">FAQ</span>
+        <div class="section-head-left">
+          <span class="section-tag">06 / FAQ</span>
           <h2>Common Questions</h2>
         </div>
 
         <div class="faq-list">
-          <div class="faq-item glass-card reveal">
-            <button class="faq-trigger" aria-expanded="false">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
               <span>Kya ChatGPT #1 ranking 100% guaranteed hai?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel" hidden>
               <p>
-                Nahi. Koi bhi third-party AI model par #1 guarantee nahi de sakta. Hum aapki digital presence
-                (Google Business Profile, structured schema, reviews, citations aur clear FAQs) ko optimize karte hain taaki AI assistants aapko samajhkar recommend karne ke chances kaafi badh jaayein.
+                Nahi. Koi bhi third-party AI model par #1 guarantee nahi de sakta. Hum aapka Google Business Profile, website JSON-LD schema, reviews aur local FAQ content clean karte hain taaki AI aapko accurately samajhkar cite kar sake.
               </p>
             </div>
           </div>
 
-          <div class="faq-item glass-card reveal">
-            <button class="faq-trigger" aria-expanded="false">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
               <span>Setup mein kitna time lagta hai aur kya access chahiye?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel" hidden>
               <p>
-                Usually 5&ndash;7 working days. Hume aapke Google Business Profile ka manager access (not password) aur website par schema/FAQ update karne ka access ya developer coordination chahiye hota hai.
+                Typically 5 se 7 working days. Hume aapke Google Business Profile ka manager access aur website par schema/FAQ block add karne ke liye CMS ya developer coordination chahiye hota hai.
               </p>
             </div>
           </div>
 
-          <div class="faq-item glass-card reveal">
-            <button class="faq-trigger" aria-expanded="false">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
               <span>Agar meri website nahi hai toh kya yeh kaam karega?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel" hidden>
               <p>
-                Website hone se impact sabse strong hota hai, kyunki AI websites se structured schema aur detailed service answers padhta hai. Agar website nahi hai, toh hum lightweight 1-page starter setup bhi guide kar sakte hain.
+                Website hone se impact kaafi strong hota hai kyunki AI structured service answers website se padhta hai. Agar website nahi hai, toh hum lightweight 1-page starter guide bhi share karte hain.
               </p>
             </div>
           </div>
 
-          <div class="faq-item glass-card reveal">
-            <button class="faq-trigger" aria-expanded="false">
-              <span>Kaunse local businesses ke liye yeh best hai?</span>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Kaunse local businesses ke liye yeh sabse useful hai?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel" hidden>
               <p>
-                High-ticket ya trust-driven local services jaise interior designers, architects, dental/skin clinics, lawyers, gyms, salons, coaching centres, aur boutique restaurants/cafes.
+                Trust-driven local services jahan log recommendation maangte hain: interior designers, architects, dental aur skin clinics, lawyers, gyms, salons, aur boutique cafes.
               </p>
             </div>
           </div>
@@ -488,23 +488,21 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
         <strong>AI Visibility Studio</strong>
-        <p>Local business AI search &amp; citation setup. Static site &mdash; zero tracking, zero data storage.</p>
+        <p>Local AI search &amp; structured citation setup. Static site, zero tracking, zero data storage.</p>
       </div>
       <div class="footer-links">
-        <a href="#problem">Why AI</a>
+        <a href="#problem">The Shift</a>
         <a href="#how-it-works">Process</a>
         <a href="#pricing">Pricing</a>
-        <a href="#lead-form">Free Check</a>
+        <a href="#lead-form">Free check</a>
       </div>
     </div>
   </footer>
 
-  <!-- Sticky Mobile WhatsApp CTA -->
   <a
     href="#"
     class="sticky-wa js-whatsapp-direct"
@@ -513,10 +511,7 @@
     rel="noopener noreferrer"
     aria-label="Chat on WhatsApp"
   >
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.1c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.14.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.15.26.1 1.68.79 1.97.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z" />
-    </svg>
-    <span>WhatsApp Us</span>
+    WhatsApp Us
   </a>
 
   <script src="script.js"></script>
